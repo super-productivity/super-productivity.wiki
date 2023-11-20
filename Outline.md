@@ -1,8 +1,7 @@
 ### [[Getting Started]]
 * Desktop Versus Web Version
-* Downloading Desktop App
-* Accessing Web Version
-* Importing Data
+* [[Downloading Desktop App|https://github.com/johannesjo/super-productivity#computer-downloads--install]]
+* [[Accessing Web Version|https://github.com/johannesjo/super-productivity#globe_with_meridians-web-version
 
 ### [[Views]]
 * The Today Page
@@ -48,6 +47,7 @@
 * Metrics
 
 ### [[Managing Your Data]]
+* Importing data
 * Exporting
 * Syncing
 * Backups
