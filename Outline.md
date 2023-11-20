@@ -66,4 +66,4 @@
 * [[Uninstalling]]
 * [[JSON / Models]]
 
-### [[Contributing]] to Super Productivity
+### [[Contributing|https://github.com/johannesjo/super-productivity#hearts-contributing]] to Super Productivity
