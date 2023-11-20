@@ -66,4 +66,4 @@
 * [[Uninstalling]]
 * [[JSON / Models]]
 
-### [[Contributing to Super Productivity]]
+### [[Contributing]] to Super Productivity
