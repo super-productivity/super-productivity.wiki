@@ -1,70 +1,69 @@
-# Installing / Opening App
-## Desktop Versus Web Version
-## Downloading Desktop App
-## Accessing Web Version
-## Importing Data
-## Where Data is Stored
+### [[Getting Started]]
+* Desktop Versus Web Version
+* Downloading Desktop App
+* Accessing Web Version
+* Importing Data
 
-# Views
-## The Today Page
-## Timeline
-## Scheduled Tasks
-## Projects
-## Tags
+### [[Views]]
+* The Today Page
+* Timeline
+* Scheduled Tasks
+* Projects
+* Tags
 
-# Tasks
-## Adding New Tasks
-## Task Attributes
-## Projects and Tags
-## Estimating Time
-## Subtasks
-## Scheduled Tasks
-## Repeat Tasks
+### [[Tasks]]
+* Adding New Tasks
+* Task Attributes
+* Projects and Tags
+* Estimating Time
+* Subtasks
+* Scheduled Tasks
+* Repeat Tasks
 
-# Tracking Your Time
-## Starting the Task
-## How Time is Logged
-## Marking Tasks Complete
-## Estimated vs Actual Time
+### [[Time Tracking]]
+* Starting the Task
+* How Time is Logged
+* Marking Tasks Complete
+* Estimated vs Actual Time
 
-# Productivity Helpers
-## Timers (Pomodoro and Simple)
-## Break Reminders
-## Idle Time Reminders
+### [[Productivity Helpers]]
+* Timers (Pomodoro and Simple)
+* Break Reminders
+* Idle Time Reminders
 
-# Working with Projects
-## Customizing Project Appearance
-## Notes
-## Bookmarks
-## Hiding Projects
+### [[Projects]]
+* Customizing Project Appearance
+* Notes
+* Bookmarks
+* Hiding Projects
 
-# Completing Your Day
-## Reflection
-## Metrics
-## Task Archiving
+### [[Completing Your Day]]
+* Reflection
+* Metrics
+* Task Archiving
 
-# Reporting
-## Quick History
-## Worklog
-## Metrics
+### [[Reporting]]
+* Quick History
+* Worklog
+* Metrics
 
-# Managing Your Data
-## Exporting
-## Syncing
-## Backups
+### [[Managing Your Data]]
+* Exporting
+* Syncing
+* Backups
+* Where Data is Stored
 
-# Integrations with Other Apps
-## Jira
-## GitHub
-## GitLab
-## OpenProject
+### [[Integrations]] with Other Apps
+* Jira
+* GitHub
+* GitLab
+* OpenProject
 
-# Settings and Preferences
+### Miscellaneous
+* [[Settings and Preferences]]
+* [[Keyboard Shortcuts]]
+* [[Upgrading]] 
+* [[Uninstalling]]
+* [[JSON / Models]]
 
-# Keyboard Shortcuts
-
-# Upgrading and Uninstalling
-
-# JSON / Models
-
-# Contributing to Super Productivity
+### [[Contributing to Super Productivity]]
