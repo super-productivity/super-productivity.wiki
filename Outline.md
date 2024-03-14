@@ -66,4 +66,7 @@
 * [[Uninstalling]]
 * [[JSON / Models]]
 
+## Trouble-shooting
+* [[Restoring data from backup]]
+
 ### [[Contributing|https://github.com/johannesjo/super-productivity#hearts-contributing]] to Super Productivity
