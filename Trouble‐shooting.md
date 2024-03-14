@@ -1,3 +1,5 @@
+# Restoring data from backup
+
 ## Standard method
 The backup path should be shown under settings and then "Automatic Backups". You can then import the backup under "Import / Export".
 
