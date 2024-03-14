@@ -1,9 +1,9 @@
-# Restoring data from backup
+## Restoring data from backup
 
-## Standard method
+### Standard method
 The backup path should be shown under settings and then "Automatic Backups". You can then import the backup under "Import / Export".
 
-## Clearing application data first
+### Clearing application data first
 In case the app does not properly start (e.g. [inconsistent task state](https://github.com/johannesjo/super-productivity/issues/3052)), the data must be cleared first:
 
 1. locate the backup and possibly make another copy of it (not strictly necessary, but can't hurt :))
