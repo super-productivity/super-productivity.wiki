@@ -1,6 +1,6 @@
 <!-- pyml disable md041 -->
 
-## [[1.00-Quickstarts]]
+## [[1.00-Quick-Start]]
 
 - [[1.01-First-Steps]]
 - [[1.02-Configure-Data-Synchronization]]
